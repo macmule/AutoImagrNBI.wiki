@@ -5,12 +5,12 @@ AutoImagrNBI is designed to cut down on the faff associated with creating NBI's,
 
 This page is the help guide for AutoImagrNBI. To download the latest version of the app & to view the source, click the button below.Download-button-small3
 
-Prerequisites
+## Prerequisites
 
 
 AutoImagrNBI's goal is to automate the NBI creation process, this will do you little good if you do not have the following things in place;
 
-NetBoot Server Connectivity
+### NetBoot Server Connectivity
 
 Your mac clients need to be able to see you NetBoot server & any NBI's hosted on it. These images can be seen via the Startup Disk pref pane:
 
@@ -18,7 +18,7 @@ Or via Boot Picker which is accessed by holding the Option key on startup.IMG_71
 
 This can be tested by creating a vanilla NetBoot Image via System Image Utility, once created upload it to your NetBoot server of choice.
 
-OS.dmg
+### OS.dmg
 
 NBI's created with AutoImagrNBI really should be created from a clean never booted Operating System disk image (read: OS.dmg).
 
