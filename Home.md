@@ -1,4 +1,4 @@
-AutoImagrNBI_128
+![AutoImagrNBI](https://macmule.com/wp-content/uploads/2015/05/AutoImagrNBI_256.png)
 AutoImagrNBI is an app that automates the creation of NetBoot Images (read: NBI's) for use with Imagr.
 
 AutoImagrNBI is designed to cut down on the faff associated with creating NBI's, by not only by allowing you to create NBI's on a different OS version. But by also saving your settings for when you next run the tool.
