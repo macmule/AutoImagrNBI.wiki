@@ -29,7 +29,7 @@ Also, with AutoImagrNBI the OS versions do not have to match. 10.7+ NBI's can be
 NOTE: Only use Composer in the case of forked builds. That is when Apple releases a "fork" of the OS for a new iteration of hardware.
 
 
-Troubleshooting the NetBoot Process
+### Troubleshooting the NetBoot Process
 
 If you have any issues in setting this far, the following (despite it's age) is still the best resource to help you in "Troubleshooting the NetBoot process." Apple also has some documentation available.
 
@@ -38,11 +38,11 @@ Also, enabling verbose booting on a client can show where in the process things 
 Lastly, if you are creating NBI's in an environment where packages used in the imaging process are hosted on a JDS instance, then you will also need to create an AFP share as outlined here.
 
 
-On Launch
+## On Launch
 
 
 
-On Launch, AutoImagrNBI's opens with  most options are greyed out, this is by design.
+On Launch, AutoImagrNBI opens with  most options are greyed out, this is by design.
 
 On selecting either, AutoImagrNBI will attempt to get their respective version details.
 
@@ -73,7 +73,7 @@ To skip to the build part of this guide, click here.
 
 
 
- JSS URL
+### Imagr Server URL
 
 
 
