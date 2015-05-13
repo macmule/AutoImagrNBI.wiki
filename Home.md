@@ -1,16 +1,14 @@
-Welcome to the AutoImagrNBI wiki!
+AutoImagrNBI_128
+AutoImagrNBI is an app that automates the creation of NetBoot Images (read: NBI's) for use with Imagr.
 
-AutoCasperNBI_128
-AutoCasperNBI is an app that automates the creation of NetBoot Images (read: NBI's) for use with Casper Imaging.
+AutoImagrNBI is designed to cut down on the faff associated with creating NBI's, by not only by allowing you to create NBI's on a different OS version. But by also saving your settings for when you next run the tool.
 
-AutoCasperNBI is designed to cut down on the faff associated with creating NBI's, by not only by allowing you to create NBI's on a different OS version. But by also saving your settings for when you next run the tool.
-
-This page is the help guide for AutoCasperNBI. To download the latest version of the app & to view the source, click the button below.Download-button-small3
+This page is the help guide for AutoImagrNBI. To download the latest version of the app & to view the source, click the button below.Download-button-small3
 
 Prerequisites
 
 
-AutoCasperNBI's goal is to automate the NBI creation process, this will do you little good if you do not have the following things in place;
+AutoImagrNBI's goal is to automate the NBI creation process, this will do you little good if you do not have the following things in place;
 
 NetBoot Server Connectivity
 
@@ -22,11 +20,11 @@ This can be tested by creating a vanilla NetBoot Image via System Image Utility,
 
 OS.dmg
 
-NBI's created with AutoCasperNBI really should be created from a clean never booted Operating System disk image (read: OS.dmg).
+NBI's created with AutoImagrNBI really should be created from a clean never booted Operating System disk image (read: OS.dmg).
 
 Clean OS.dmg's can be created via AutoDMG, Casper Admin or Composer (see "Building OS Packages" in the Casper Suite Administrator's Guide.)
 
-Also, with AutoCasperNBI the OS versions do not have to match. 10.7+ NBI's can be created on 10.7+ Macs running AutoCasperNBI.
+Also, with AutoImagrNBI the OS versions do not have to match. 10.7+ NBI's can be created on 10.7+ Macs running AutoImagrNBI.
 
 NOTE: Only use Composer in the case of forked builds. That is when Apple releases a "fork" of the OS for a new iteration of hardware.
 
@@ -44,13 +42,13 @@ On Launch
 
 
 
-On Launch, AutoCasperNBI's opens with  most options are greyed out, this is by design.
+On Launch, AutoImagrNBI's opens with  most options are greyed out, this is by design.
 
-On selecting either, AutoCasperNBI will attempt to get their respective version details.
+On selecting either, AutoImagrNBI will attempt to get their respective version details.
 
 Once you the version details have been found, the other options will become available.
 
-When selecting an OS.dmg for the 1st time, AutoCasperNBI may appear to "hang" This is as the OS.dmg is silently mounted using hdituil attach. The reason for this can be found in the hdiutil man page: "hdiutil attach attempts to intelligently verify images that contain checksums before attaching them. If hdiutil can write to an image it has verified, attach will store an attribute with the image so that it will not be verified again unless its timestamp changes."
+When selecting an OS.dmg for the 1st time, AutoImagrNBI may appear to "hang" This is as the OS.dmg is silently mounted using hdituil attach. The reason for this can be found in the hdiutil man page: "hdiutil attach attempts to intelligently verify images that contain checksums before attaching them. If hdiutil can write to an image it has verified, attach will store an attribute with the image so that it will not be verified again unless its timestamp changes."
 
 
 
@@ -58,11 +56,11 @@ When selecting an OS.dmg for the 1st time, AutoCasperNBI may appear to "hang" Th
 
 
 
-With both an OS.dmg & Casper Imaging.app selected, the rest of the main window will become available.
+With both an OS.dmg & Imagr.app selected, the rest of the main window will become available.
 
-The NetBoot Name field will auto populate, in the format of  "<OS Version> AutoCasperNBI", the "NetBoot Image Index" will be set to a random number & the "Serve Image over" options will be shown.
+The NetBoot Name field will auto populate, in the format of  "<OS Version> AutoImagrNBI", the "NetBoot Image Index" will be set to a random number & the "Serve Image over" options will be shown.
 
-If you now click "Build", & AutoCasperNBI will start the NBI creation process.
+If you now click "Build", & AutoImagrNBI will start the NBI creation process.
 
 To skip to the build part of this guide, click here.
 
@@ -81,21 +79,21 @@ To skip to the build part of this guide, click here.
 
 
 
-If you wish to have Casper Imaging auto-populated with a JSS's details, then enter the full JSS URL in the JSS URL text field.
+If you wish to have Imagr auto-populated with a JSS's details, then enter the full JSS URL in the JSS URL text field.
 
-AutoCasperNBI will try & retrieve the version of the given JSS & will check it's version against that of the version of Casper Imaging selected earlier.
+AutoImagrNBI will try & retrieve the version of the given JSS & will check it's version against that of the version of Imagr selected earlier.
 
-If there is a minor version difference (for example: 9.1 & 9.2), the AutoCasperNBI will reflect that in it's wording in the JSS URL box as well as change the indicators  on the Casper Imaging & JSS icons to yellow.
+If there is a minor version difference (for example: 9.1 & 9.2), the AutoImagrNBI will reflect that in it's wording in the JSS URL box as well as change the indicators  on the Imagr & JSS icons to yellow.
 
 Likewise if there is a major version difference (for example: 8.x & 9.x), these indicators will show be red & the wording will warn accordingly.
 
-The rationale is that you may wish to try different minor releases of Casper Imaging when tracking down an imaging issue.
+The rationale is that you may wish to try different minor releases of Imagr when tracking down an imaging issue.
 
 You may also wish to build NBI's with in advance of performing a major version JSS update.
 
-However, it's strongly recommend to not put into production NBI's with major version differences between Casper Imaging & JSS.
+However, it's strongly recommend to not put into production NBI's with major version differences between Imagr & JSS.
 
-NOTE: If you enter a JSS URL, this is written to AutoCasperNBI's plist for when you next run AutoCasperNBI.
+NOTE: If you enter a JSS URL, this is written to AutoImagrNBI's plist for when you next run AutoImagrNBI.
 
 
 NetBoot Required Settings
@@ -104,7 +102,7 @@ NetBoot Required Settings
 
 NetBoot Name:
 
-AutoCasperNBI will set this field to "<OS version> AutoCasperNBI," this name is the name of the folder AutoCasperNBI will create for the NBI, as well as the name of the NBI that is shown to clients (except when running NetSUS as this shows as "Faux NetBoot")
+AutoImagrNBI will set this field to "<OS version> AutoImagrNBI," this name is the name of the folder AutoImagrNBI will create for the NBI, as well as the name of the NBI that is shown to clients (except when running NetSUS as this shows as "Faux NetBoot")
 
 If uploading to a NetSUS, this name cannot contain a space & by enabling "Will be served from a NetSUS appliance" should remove any spaces you have.
 
@@ -114,17 +112,17 @@ A NetBoot Images Index (alongside it's name) is used to identify the NBI to clie
 
 If this NBI is to be hosted on only one server, then the image index will need to be a value between 1-4095. But, if you're load-balancing the NBI by hosting it on more than one server you'll need to set a value between 4096-65535.
 
-The value of the index is randomly determined by AutoCasperNBI & is dependent on whether the "Will be served from more than one server" checkbox is enabling.
+The value of the index is randomly determined by AutoImagrNBI & is dependent on whether the "Will be served from more than one server" checkbox is enabling.
 
 Serve Image Over:
 
 Depending on your environment, one option may work better than the other. You can select which option to set in the NBI  here.
-NOTE: The selections made to "Will be served from a NetSUS appliance",  "Will be served from more than one server" & "Serve Image over" are written to AutoCasperNBI's plist.
+NOTE: The selections made to "Will be served from a NetSUS appliance",  "Will be served from more than one server" & "Serve Image over" are written to AutoImagrNBI's plist.
 
 Options
 
 
-Technically, you could just hit the build button & be on your way. But AutoCasperNBI can do much more & does several things in creating an NBI.
+Technically, you could just hit the build button & be on your way. But AutoImagrNBI can do much more & does several things in creating an NBI.
 
 Pressing the Options button will open a new tabbed window, each of the Tabs & the options within are discussed in detail below.
 
@@ -141,21 +139,21 @@ When creating NetBoot images on 10.9-10.9.3, older macs would fail to NetBoot du
 
 TFTP is used during the NetBoot boot process to download the kernel cache, & so older macs would fail to NetBoot.
 
-If a 10.9.x OS.dmg is selected, AutoCasperNBI will remove some unneeded extensions in order to generate a kernel cache that is below 32MB allowing older Macs to NetBoot.
+If a 10.9.x OS.dmg is selected, AutoImagrNBI will remove some unneeded extensions in order to generate a kernel cache that is below 32MB allowing older Macs to NetBoot.
 
 By happy coincidence deleting the same kernel extensions stops an prompt when creating a 10.9.x NBI on 10.10.x as they are unsigned.
 
 Suppresses Apple/iCloud & Diagnostics Setup Assistants:
 
-Ideally the NBI will boot straight into the root user with Casper Imaging running, therefore the Apple,  iCloud & Diagnostics setup assistants are suppressed.
+Ideally the NBI will boot straight into the root user with Imagr running, therefore the Apple,  iCloud & Diagnostics setup assistants are suppressed.
 
 Creates & Auto logs in as Root: 
 
-AutoCasperNBI will always enable the root user & will auto login as root.
+AutoImagrNBI will always enable the root user & will auto login as root.
 
-The premise of using Casper Imaging is to semi-automate the imaging process, making it hands off from clicking Casper Imaging's "Install" button.  However, if you're using Autorun data the imaging process can be fully automated.
+The premise of using Imagr is to semi-automate the imaging process, making it hands off from clicking Imagr's "Install" button.  However, if you're using Autorun data the imaging process can be fully automated.
 
-If a non-root account is used to login to the NBI, Casper Imaging will prompt every 5 minutes for administrative details, which will somewhat hamper the imaging process.
+If a non-root account is used to login to the NBI, Imagr will prompt every 5 minutes for administrative details, which will somewhat hamper the imaging process.
 
 The root users password is set to: netboot.
 
@@ -174,37 +172,37 @@ Creates A Minimal Dock for Root Account:
 The root accounts dock is set to the below.
  Dock
 
-Copies Casper Imaging to the NBI's Applications Folder:
+Copies Imagr to the NBI's Applications Folder:
 
-The Casper Imaging.app selected earlier is copied into the /Applications folder of the NBI.
+The Imagr.app selected earlier is copied into the /Applications folder of the NBI.
 
-Launches Casper Imaging At Login:
+Launches Imagr At Login:
 
-A Launch Agent is installed which launches Casper Imaging once logged into the NBI.
+A Launch Agent is installed which launches Imagr once logged into the NBI.
 
-This Launch Agent can be found at: /Library/LaunchAgents/com.AutoCasperNBI.CasperImaging.plist
+This Launch Agent can be found at: /Library/LaunchAgents/com.AutoImagrNBI.CasperImaging.plist
 
-Enables Casper Imaging's debug mode:
+Enables Imagr's debug mode:
 
-Casper Imaging's debug mode is enabled by creating a folder called "debug" in Casper Imaging. (Full path is: /Applications/Casper Imaging.app/Contents/Support/debug)
+Imagr's debug mode is enabled by creating a folder called "debug" in Imagr. (Full path is: /Applications/Imagr.app/Contents/Support/debug)
 
 This can be helpful when troubleshooting issues with JAMF Support.
 
-Removes Casper Imaging's Quarantine Flag:
+Removes Imagr's Quarantine Flag:
 
-If the version of Casper Imaging selected is one that has just been download from JAMFNation, it may still have the Quarantine Flag. AutoCasperNBI removes the flag if present.
+If the version of Imagr selected is one that has just been download from JAMFNation, it may still have the Quarantine Flag. AutoImagrNBI removes the flag if present.
 
 Import JSS CA Certificate & Trusts As Root:
 
-If you have entered a JSS URL, AutoCasperNBI will download the JSS's CA cert to the NBI & on launch this cert will be added as a trusted root certificate.
+If you have entered a JSS URL, AutoImagrNBI will download the JSS's CA cert to the NBI & on launch this cert will be added as a trusted root certificate.
 
 This will mean that the NBI will trust JDS connections without prompting to accept the cert, as the whole trust chain should be on the NBI.
 
 Enable Invalid JSS Cert (if a JSS URL is given):
 
-If a JSS URL is given, AutoCasperNBI will write to Casper Imaging's plist to enable connection to a JSS with an invalid SSL cert.
+If a JSS URL is given, AutoImagrNBI will write to Imagr's plist to enable connection to a JSS with an invalid SSL cert.
 
-Casper Imaging can see a JSS's certificate being as being invalid either due to them being self-signed, signed by a private CA or if the NBI's time is not correct.
+Imagr can see a JSS's certificate being as being invalid either due to them being self-signed, signed by a private CA or if the NBI's time is not correct.
 
 Disables App Nap:
 
@@ -220,7 +218,7 @@ Spotlight indexing can stop a volume from being unmounted, & so Spotlight is dis
 
 Disables TimeMachine prompts:
 
-OSX, by default, will ask if you wish to use new disks for TimeMachine backups. This can get boring pretty fast when imaging macs, as you can see the prompt several times. So AutoCasperNBI disables the prompts.
+OSX, by default, will ask if you wish to use new disks for TimeMachine backups. This can get boring pretty fast when imaging macs, as you can see the prompt several times. So AutoImagrNBI disables the prompts.
 
 Disables Gatekeeper:
 
@@ -232,7 +230,7 @@ Disk Utilities Debug menu is enabled, giving access to some more detailed inform
 
 Enables Diskless NetBoot:
 
-NBI's used for Casper Imaging are required to be diskless, so that the booted Macs HD can be erased or partitioned as needed.
+NBI's used for Imagr are required to be diskless, so that the booted Macs HD can be erased or partitioned as needed.
 
 Expands NetBoot Image to 64GB:
 
@@ -253,7 +251,7 @@ Options - Standard
 
 Set NetBoot Description:
 
-If selected, AutoCasperNBI will generate a description for the NBI that contains the OS.dmg's OS & build versions, Casper Imaging's version, the JSS URL (if supplied), the name of the user that created the NBI & the date of creation.
+If selected, AutoImagrNBI will generate a description for the NBI that contains the OS.dmg's OS & build versions, Imagr's version, the JSS URL (if supplied), the name of the user that created the NBI & the date of creation.
 
 Reduce Image Size:
 
@@ -261,15 +259,15 @@ Reducing the NBI's size is not needed, really it's not.
 
 NetBoot clients will only pull the data required to boot the OS, so starting with a clean OS.dmg will lower what the clients request.
 
-However, AutoCasperNBI can be used to reduce the size of the NBI by checking this box.
+However, AutoImagrNBI can be used to reduce the size of the NBI by checking this box.
 
 The resulting DMG size will vary, but for 10.7-10.9 NBI's it falls under 8GB, for 10.10 it's around 8.7GB. This dmg will be named NetBoot.reduced.dmg & will be in the NBI folder.
 
-There is a long list of items that AutoCasperNBI removes, & whilst i've not listed them anywhere other than the code, below are the apps & utilities that are left on the NBI post reduction:
+There is a long list of items that AutoImagrNBI removes, & whilst i've not listed them anywhere other than the code, below are the apps & utilities that are left on the NBI post reduction:
 
 
 
-/Applications/Casper Imaging.app
+/Applications/Imagr.app
 /Applications/Launchpad.app
 /Applications/Safari.app
 /Applications/System Preferences.app
@@ -296,13 +294,13 @@ One of the benefits of imaging via a NetBoot instead of a NetInstall is that you
 
 Another benefit of NetBoot, is that you can perform some diagnostics when NetBooted, things like repairing permissions etc are possible as you're not booted to the same volume you're running the repair on.
 
-If you check "Enable ARD" the username & password you enter are written in plain text to AutoCasperNBI's plist, but on the NBI itself they are encoded. When the NBI is started up, AutoCasperNBI's launch daemon runs a script that will create a user with the username & password given & then enables ARD.
+If you check "Enable ARD" the username & password you enter are written in plain text to AutoImagrNBI's plist, but on the NBI itself they are encoded. When the NBI is started up, AutoImagrNBI's launch daemon runs a script that will create a user with the username & password given & then enables ARD.
 
 When "Enable VNC", is checked the VNC password is written to the NBI in the following file,
 
 /Library/Preferences/com.apple.VNCSettings.txt this password is obfuscated via a perl command.
 
-This password is again written to AutoCasperNBI's plist.
+This password is again written to AutoImagrNBI's plist.
 
 Desktop Picture:
 
@@ -310,14 +308,14 @@ Checking this option will replace the default desktop located: /System/Library/C
 
 Nothing is done in regards to resizing etc, so bare that in mind with the image you set.
 
-The path to this image is written to AutoCasperNBI's plist. On build AutoCasperNBI will check that the image exists, alerting if it cannot be found.
+The path to this image is written to AutoImagrNBI's plist. On build AutoImagrNBI will check that the image exists, alerting if it cannot be found.
 
 
 Options - Advanced
 
 
 
-NOTE: Anything set in this panel is written to AutoCasperNBI's plist.
+NOTE: Anything set in this panel is written to AutoImagrNBI's plist.
 
 Time Server:
 
@@ -331,7 +329,7 @@ From the "NetBoot Language" pop up includes a list of OSX's "tier 1 languages" (
 
 Create a Restorable DMG:
 
-When this option is checked, AutoCasperNBI will create a second ASR'd read-only DMG in the NBI folder.
+When this option is checked, AutoImagrNBI will create a second ASR'd read-only DMG in the NBI folder.
 
 This read-only DMG can then be restored to external media, such as a USB stick. This gives you a portable OS from which you can image.
 
@@ -352,15 +350,15 @@ Simple Finder is a stripped down, simplified version of the Finder. Checking thi
 
 Options - Additionals
 
-NOTE: Anything set in this panel is written to AutoCasperNBI's plist.
+NOTE: Anything set in this panel is written to AutoImagrNBI's plist.
 
 Certificates:
 
 Certificates added here are copied to the following location on the NBI:
 
-/Library/Application Support/AutoCasperNBI/Certificates/
+/Library/Application Support/AutoImagrNBI/Certificates/
 
-When the NBI is started up, AutoCasperNBI's launch daemon runs a script that trust as root any certificates found in this location.
+When the NBI is started up, AutoImagrNBI's launch daemon runs a script that trust as root any certificates found in this location.
 
 Install Additional Packages:
 
@@ -380,7 +378,7 @@ Packages added here, are installed onto the NBI after any items are deleting off
 
 
 
-On launch & pre-build AutoCasperNBI checks that the selected certificates &/or packages exist.
+On launch & pre-build AutoImagrNBI checks that the selected certificates &/or packages exist.
 
 If any certificates &/or packages cannot be found when the build button is pressed, you'll receive an alert & the build will stop.
 
@@ -388,7 +386,7 @@ Any that are missing are shown in red under the "Additionals" tab.
 
 If they are missing as you've not connect some removable media they were on, reconnect the media & then click the refresh button.
 
-AutoCasperNBI will again check that the items exist & in finding them, will change the text to black.
+AutoImagrNBI will again check that the items exist & in finding them, will change the text to black.
 
 
 
@@ -403,38 +401,38 @@ Administrative Privileges
 
 Screen Shot 2014-10-17 at 08.29.00
 
-Administrative privileges are required by AutoCasperNBI  in order to build the NBI without prompting for permissions every 5 minutes as per sudoers 5 minute timeout.
+Administrative privileges are required by AutoImagrNBI  in order to build the NBI without prompting for permissions every 5 minutes as per sudoers 5 minute timeout.
 
-AutoCasperNBI caches the entered username & password to variables within AutoCasperNBI & they are not written anywhere.
+AutoImagrNBI caches the entered username & password to variables within AutoImagrNBI & they are not written anywhere.
 
 
 NBI Folder Location
 
 Screen Shot 2014-10-17 at 12.08.51
 
-On clicking "Build" AutoCasperNBI will ask for the location to create the NBI's enclosing folder. If the folder /System/Library/NetBoot/NetBootSP0/ is found, then this folder is offered. If not, then AutoCasperNBI offers to create the NBI's enclosing folder on your Desktop.
+On clicking "Build" AutoImagrNBI will ask for the location to create the NBI's enclosing folder. If the folder /System/Library/NetBoot/NetBootSP0/ is found, then this folder is offered. If not, then AutoImagrNBI offers to create the NBI's enclosing folder on your Desktop.
 
 
 Space Needed
 
 
 
-With a location selected, AutoCasperNBI checks to make sure there is enough space available to create the NBI.
+With a location selected, AutoImagrNBI checks to make sure there is enough space available to create the NBI.
 
-AutoCasperNBI reads the used space on the OS.dmg, rounds up the used space & then checks the destination to see if we have enough space, erroring if not.
+AutoImagrNBI reads the used space on the OS.dmg, rounds up the used space & then checks the destination to see if we have enough space, erroring if not.
 
 
 Building The NBI
 
 Screen Shot 2015-04-29 at 20.02.59
 
-Once all checks have passed, AutoCasperNBI will close it's windows & show the progress bar shown above. This gives visible feedback as to the builds progress.
+Once all checks have passed, AutoImagrNBI will close it's windows & show the progress bar shown above. This gives visible feedback as to the builds progress.
 
 The contents of OS.dmg are copied to a new DMG within the NBI folder. (Well a sparse image which is then renamed dmg).
 
-You may see AutoCasperNBI show as "not responding" during the NBI creation, this is normal & a side affect of writing an app in AppleScript as it's not able to multiple thread.
+You may see AutoImagrNBI show as "not responding" during the NBI creation, this is normal & a side affect of writing an app in AppleScript as it's not able to multiple thread.
 
-During these "hangs" the cogs animation will continue, just leave AutoCasperNBI to do it's thing.
+During these "hangs" the cogs animation will continue, just leave AutoImagrNBI to do it's thing.
 
 The NBI creation can take upto 20 minutes on a Mac with an SSD, to 90 minutes if running on a spinning disk.
 
@@ -450,7 +448,7 @@ Logging
 
 Screen Shot 2014-10-17 at 12.17.02
 
-AutoCasperNBI writes it's logs to ~/Library/Logs/AutoCasperNBI/. These can be quite verbose, but are handy if you need to troubleshoot why AutoCasperNBI is failing to create the NBI or if you just wish to have a nose at what it's doing.
+AutoImagrNBI writes it's logs to ~/Library/Logs/AutoImagrNBI/. These can be quite verbose, but are handy if you need to troubleshoot why AutoImagrNBI is failing to create the NBI or if you just wish to have a nose at what it's doing.
 
 If you do have any issues, please log them here. You are taken to the same page when you select Help > Log An Issue from the menu bar.
 
@@ -461,23 +459,23 @@ Updating
 
 Screen Shot 2014-10-19 at 22.43.44
 
-AutoCasperNBI checks for updates once a day, if an update is found you'll will be asked to update.
+AutoImagrNBI checks for updates once a day, if an update is found you'll will be asked to update.
 
-You can also manually check for updates by clicking AutoCasperNBI > Check For Updates.. from the menubar.
+You can also manually check for updates by clicking AutoImagrNBI > Check For Updates.. from the menubar.
 
 
 Issues
 
-With any software, there is bound to be some issues. For known issues please see AutoCasperNBI's read me, to log an issue please visit this page.
+With any software, there is bound to be some issues. For known issues please see AutoImagrNBI's read me, to log an issue please visit this page.
 
-AutoCasperNBI will generally error out with a message like the below that has a button that links to the log:
+AutoImagrNBI will generally error out with a message like the below that has a button that links to the log:
 
 Screen Shot 2015-04-29 at 20.51.45
 
 
 Secret Sauce
 
-AutoCasperNBI & Casper NetInstall Creator leverage the same methods to create NetBoot & NetInstall images as System Image Utility.
+AutoImagrNBI & Casper NetInstall Creator leverage the same methods to create NetBoot & NetInstall images as System Image Utility.
 
 These scripts can be found at the following location on 10.9:
 
