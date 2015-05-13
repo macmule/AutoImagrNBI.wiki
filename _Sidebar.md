@@ -1,6 +1,7 @@
 ### Introduction
 * [[Home]]
 * [[Getting Started]]
+* [[On Launch]]
 
 ### Configuration
 * [[Configuration]]
