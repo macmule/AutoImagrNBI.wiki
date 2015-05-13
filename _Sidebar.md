@@ -1,8 +1,8 @@
-### Introduction
-* [[About]]
+* [[Home]]
 
 ### Prerequisites
 * [[Prerequisites]]
+    * [[NetBoot Server Connectivity]]
 
 ### Configuration
 * [[Configuration]]
