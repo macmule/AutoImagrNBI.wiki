@@ -1,7 +1,8 @@
 ### Introduction
-* [[Home]]
-* [[Getting Started]]
-* [[On Launch]]
+* [[About]]
+
+### Prerequisites
+* [[Prerequisites]]
 
 ### Configuration
 * [[Configuration]]
