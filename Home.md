@@ -73,7 +73,7 @@ To skip to the build part of this guide, click here.
 
 
 
-### Imagr Server URL
+## Imagr Server URL
 
 
 
@@ -96,17 +96,17 @@ However, it's strongly recommend to not put into production NBI's with major ver
 NOTE: If you enter a JSS URL, this is written to AutoImagrNBI's plist for when you next run AutoImagrNBI.
 
 
-NetBoot Required Settings
+## NetBoot Required Settings
 
 
 
-NetBoot Name:
+### NetBoot Name:
 
 AutoImagrNBI will set this field to "<OS version> AutoImagrNBI," this name is the name of the folder AutoImagrNBI will create for the NBI, as well as the name of the NBI that is shown to clients (except when running NetSUS as this shows as "Faux NetBoot")
 
 If uploading to a NetSUS, this name cannot contain a space & by enabling "Will be served from a NetSUS appliance" should remove any spaces you have.
 
-NetBoot Image Index:
+### NetBoot Image Index:
 
 A NetBoot Images Index (alongside it's name) is used to identify the NBI to clients & server.
 
@@ -114,12 +114,12 @@ If this NBI is to be hosted on only one server, then the image index will need t
 
 The value of the index is randomly determined by AutoImagrNBI & is dependent on whether the "Will be served from more than one server" checkbox is enabling.
 
-Serve Image Over:
+### Serve Image Over:
 
 Depending on your environment, one option may work better than the other. You can select which option to set in the NBI  here.
 NOTE: The selections made to "Will be served from a NetSUS appliance",  "Will be served from more than one server" & "Serve Image over" are written to AutoImagrNBI's plist.
 
-Options
+## Options
 
 
 Technically, you could just hit the build button & be on your way. But AutoImagrNBI can do much more & does several things in creating an NBI.
@@ -129,11 +129,11 @@ Pressing the Options button will open a new tabbed window, each of the Tabs & th
 Each option also has a Tool Tip which  explain their function.
 
 
-Options - Always Set
+### Options - Always Set
 
 
 
-Reduces Kernel Cache if a 10.9x NBI:
+#### Reduces Kernel Cache if a 10.9x NBI:
 
 When creating NetBoot images on 10.9-10.9.3, older macs would fail to NetBoot due to the kernel cache being over the 32MB limit they had set in TFTP.
 
@@ -143,7 +143,7 @@ If a 10.9.x OS.dmg is selected, AutoImagrNBI will remove some unneeded extension
 
 By happy coincidence deleting the same kernel extensions stops an prompt when creating a 10.9.x NBI on 10.10.x as they are unsigned.
 
-Suppresses Apple/iCloud & Diagnostics Setup Assistants:
+#### Suppresses Apple/iCloud & Diagnostics Setup Assistants:
 
 Ideally the NBI will boot straight into the root user with Imagr running, therefore the Apple,  iCloud & Diagnostics setup assistants are suppressed.
 
