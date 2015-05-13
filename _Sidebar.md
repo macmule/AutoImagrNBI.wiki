@@ -1,5 +1,3 @@
-* [[Home]]
-
 ### Prerequisites
 * [[Prerequisites]]
     * [[NetBoot Server Connectivity]]
