@@ -1,5 +1,5 @@
 ### Introduction
-* [[Prequisites]]
+* [[Home]]
 * [[Getting Started]]
 
 ### Configuration
